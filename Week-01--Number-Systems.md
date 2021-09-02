@@ -6,4 +6,4 @@ There are multiple number systems used throughout the world today, the most nota
 * continue to count upward and when you reach the last number once again, increase the last digit on the left by 1
 * when all numbers have been used on the left and the right make both numbers zero and once again add a 1 to the left 
 
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/ZDO4ZwI"  ><a href="//imgur.com/a/ZDO4ZwI">decimal number system</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
+![](https://imgur.com/Hia6rEK)

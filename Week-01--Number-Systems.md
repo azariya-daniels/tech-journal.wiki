@@ -15,6 +15,7 @@ _Hexadecimal_ uses numbers 1-9 and and letters A-F, a single digit in hex can be
 
 
 ## Signed and Unsigned Numbers???
+### The whole page
 
 Signed numbers can be negative and positive while unsigned numbers can only be positive and cannot be negative. _Computer word_ is a component of data with a specific length that a cpu can process at once. They go on a scale from least significant(the right side) to the most significant (the left side). With unsigned encoding every number has its own unique representation. With two's complement encoding (most used to represent signed integers) the most important bit is negative. In turn, all negative numbers will have 1 in the most important bit. In order to convert a number with w-bits with more than it you would add 0's to the left, fill any extra bits with 0's. Sign extensions can be used to convert two's complements to a word. 
 ![](https://miro.medium.com/max/875/1*3K3tmUWwebLAvVEP-HuocA.png)

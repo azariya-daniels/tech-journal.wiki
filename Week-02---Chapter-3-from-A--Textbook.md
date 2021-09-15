@@ -46,8 +46,11 @@ With the way that I use my personal computer I would benefit more from increasin
 
 
 ## Clocking
+Clock: an electronic component that provides timing signals to all motherboard components. A PC's clock is normally measured in MHz.
+A clock signal is used to control the 1s and 0s move in out and out of the processor. One cycle goes from one point one the sine wave to the next point that is in the same place. On old computers data is sent once during a clock cycle. Then it was upgraded to twice every cycle and now data is sent four times every clock cycle.
 
 
+## Graphics Processing Unit (GPU)
 
 
 

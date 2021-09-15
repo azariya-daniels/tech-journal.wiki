@@ -18,7 +18,7 @@ Arithmetic logic unit: does all the calculations and comparison logic that the c
 **Pipelines**
 Pipelines are separate internal buses and processors have several that operate at the same time. Pipelining is basically changing how the CPU handles instructions.
 
-
+_**Guiding Question**_
 1.) The chapter portrays pipelines as a unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
 
 pipelining is not only extremely complicated to do but also can lead to a break down if pipelining can not be used with the set of instructions you are using. 
@@ -40,6 +40,7 @@ Different Levels of Cache:
 
      System performance mostly depends on how efficient the cache controller is but sometimes the more cache memory a system has the better it performs. 
 
+_**Guiding Question**_
 2.) Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
 
 With the way that I use my personal computer I would benefit more from increasing the disk storage. As a college student money is tight and I don't use my personal computer to play games or run any heavy programs that I need to be able to move fast on.

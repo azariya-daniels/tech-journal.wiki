@@ -38,9 +38,10 @@ Different Levels of Cache:
     
  Figure 3.6 of [Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition - Chapter 3](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/ch03.html#ch03lev1sec2)
 
-
+     System performance mostly depends on how efficient the cache controller is but sometimes the more cache memory a system has the better it performs. 
 
 2.) Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
 
+With the way that I use my personal computer I would benefit more from increasing the disk storage. As a college student money is tight and I don't use my personal computer to play games or run any heavy programs that I need to be able to move fast on.
 
 Reference: [Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition - Chapter 3](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/ch03.html#ch03lev1sec2)

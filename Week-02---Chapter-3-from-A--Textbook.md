@@ -25,6 +25,21 @@ pipelining is not only extremely complicated to do but also can lead to a break 
 
 
 ## Cache
+
+Cache memory: fast memory designed to increase the speed of a processors operations. Whatever data that the CPU is looking for, cache provides a way to access that information quickly. If the information is not in cache then the CPU will look for it in the RAM, and if it is not in the RAM either then the CPU will get it from the hard drive and place it in the cache (or the main memory)
+
+Different Levels of Cache:
+* L1 Cache: integrated into the processor
+* L2 Cache: in the processor packaging but not the CPU (on-die cache)
+* L3 Cache: commonly found in powerful processors located in the CPU on-die or the motherboard.
+
+
+![Cache analogy Diagram](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9780134393193/files/graphics/03fig06.jpg)
+    
+ Figure 3.6 of [Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition - Chapter 3](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/ch03.html#ch03lev1sec2)
+
+
+
 2.) Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
 
 

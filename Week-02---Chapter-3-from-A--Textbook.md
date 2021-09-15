@@ -46,13 +46,24 @@ With the way that I use my personal computer I would benefit more from increasin
 
 
 ## Clocking
-Clock: an electronic component that provides timing signals to all motherboard components. A PC's clock is normally measured in MHz.
+Clock: an electronic component that provides timing signals to all motherboard components.
+A PC's clock is normally measured in MHz.
 A clock signal is used to control the 1s and 0s move in out and out of the processor. One cycle goes from one point one the sine wave to the next point that is in the same place. On old computers data is sent once during a clock cycle. Then it was upgraded to twice every cycle and now data is sent four times every clock cycle.
 
 
 ## Graphics Processing Unit (GPU)
+GPU: a video adapter processor that assists in video communication between the video adapter and the system processor. Also known as video processor
 
+If you want better video performance on your computer you would buy a video adapter that has a GPU. If you have an integrated GPU(iGPU) an outside video card is not required and data is processed faster with less use of power. GPUs contain many smaller core processors. Computer systems can have multiple GPUs. iGPUs can have their own cache memory or share it with the CPU. They can also be apart of the chipset or be included with CPU on-die.
 
+## Processor Cooling
+Processor cooling is important to the computer
+
+methods of processor cooling:
+* Heat Sink: a type of metal that is attached to the top of the processor or motherboard. Heat is moved from the processor to the heat sink and then blown back by the air
+* Fan: fans can be attached/installed in cases
+* Thermal Paste: A paste applied to the top of the processor to attach the heat sink. Disperses the heat evenly between the processor and the heat sink.
+* Liquid Cooling: 
 
 
 

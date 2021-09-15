@@ -63,7 +63,10 @@ methods of processor cooling:
 * Heat Sink: a type of metal that is attached to the top of the processor or motherboard. Heat is moved from the processor to the heat sink and then blown back by the air
 * Fan: fans can be attached/installed in cases
 * Thermal Paste: A paste applied to the top of the processor to attach the heat sink. Disperses the heat evenly between the processor and the heat sink.
-* Liquid Cooling: 
+* Liquid Cooling: Circulated through the system. Processor heat is moved from the cooling. The hot liquid will be transported to the back of the system and released out the case.
+* Passive Cooling: A heat sink that does not have a fan attached.
+
+The processor will be the largest chip on the motherboard with no fan attached.
 
 
 

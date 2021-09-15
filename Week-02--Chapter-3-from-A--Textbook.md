@@ -1,5 +1,5 @@
 ## Processor Overview
-Processor: 
+Processor: the central electronic chip that determines a computers power (32 or 64 bit) also known as the CPU
 
 
 

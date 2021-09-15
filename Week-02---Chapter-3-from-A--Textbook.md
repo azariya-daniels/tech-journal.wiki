@@ -13,12 +13,18 @@ Processors can have varying speeds that are measured in Gigahertz(GHz). Hertz is
 Processors operate with 2 numbers - 1 and 0, and to move the 1s and 0s across the motherboard there are lines called a bus. Internal data buses are made up of 16 different lines. To communicate with outside devices the CPU uses an external data bus.
 
 **ALUs**
-Arithmetic logic unit: does all the calculations and comparison logic that the computer needs. The control unit 
+Arithmetic logic unit: does all the calculations and comparison logic that the computer needs. The control unit organizes activities in the processor while the Input/Output unit deals with data coming and going in the processor. Before the bits are processed, the registers make a high speed storage area for the 1s and 0s
+
+**Pipelines**
+Pipelines are separate internal buses and processors have several that operate at the same time. Pipelining is basically changing how the CPU handles instructions.
 
 
 1.) The chapter portrays pipelines as a unquestioned benefit, but can you think of any downsides to pipelining, or any scenarios where pipelining may not be effective?
 
+pipelining is not only extremely complicated to do but also can lead to a break down if pipelining can not be used with the set of instructions you are using. 
 
+
+## Cache
 2.) Consider the tasks you typically use your personal computer for. Would you benefit more from increasing the amount of cache/RAM (faster access, but more expensive) or disk storage (slower, but cheaper)?
 
 

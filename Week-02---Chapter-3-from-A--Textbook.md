@@ -44,4 +44,13 @@ Different Levels of Cache:
 
 With the way that I use my personal computer I would benefit more from increasing the disk storage. As a college student money is tight and I don't use my personal computer to play games or run any heavy programs that I need to be able to move fast on.
 
+
+## Clocking
+
+
+
+
+
+
+
 Reference: [Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition - Chapter 3](https://learning.oreilly.com/library/view/complete-comptia-a/9780134393193/ch03.html#ch03lev1sec2)

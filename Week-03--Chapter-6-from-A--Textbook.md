@@ -1,2 +1,9 @@
 ## Memory Management Handout Summary
 ### Basic Memory Management
+**Partitioning**: Partitioning is splitting memory into multiple sections it allows the system to multiprogram and multitask. There can be either variable or fixed partitions
+> * Fixed Partitioning: the physical memory is divided into partitions and then a process will be assigned to them
+> * Variable Partitioning: handles the problem of internal fragmentation found in fixed partitioning by allowing the size of the partitions to be changed after they are created
+
+**Virtual Memory**: makes an application believe that it has working memory while they actually do not and there is a possibility of overflow on to disk storage. The operating system and the CPU co-manage virtual memory responsibility
+
+**Paging**: 

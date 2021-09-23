@@ -25,3 +25,6 @@ Non-contiguous Organization: Computer memory organized into multiple locations s
 
 ### Segmentation
 A common way to attain memory protection. A value that identifies a segment and offset are included a instruction operand.  
+
+
+hhhh

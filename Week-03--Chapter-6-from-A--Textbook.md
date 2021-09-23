@@ -28,3 +28,10 @@ A common way to attain memory protection. A value that identifies a segment and 
 
 
 ## Process Management Summary
+### The Concept of Process
+there are multiple ways to explain the concept of process. Those ways include: 
+* an instance of program in execution
+
+*an asynchronous activity
+
+*unit of work individually schedulable by an operation system

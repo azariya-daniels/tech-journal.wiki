@@ -14,4 +14,10 @@ Relocation: programs that are not in a fixed point in memory but are in differen
 
 Protection: all process should be protected against issues created by other processes, intentionally and accidentally. All memory needs to be checked to make sure they only reference memory for that specific process
 
-Sharing: 
+Sharing: Protection mechanisms need to be able to allows other processes to access that same memory.
+
+Contiguous Organization: Organizing programs into sequential modules that cannot be modified and that contain potentially modified data.
+
+Non-contiguous Organization: Computer memory organized into multiple locations separated by need vs. available space.
+
+### Segmentation

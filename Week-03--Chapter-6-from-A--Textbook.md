@@ -32,6 +32,12 @@ A common way to attain memory protection. A value that identifies a segment and 
 there are multiple ways to explain the concept of process. Those ways include: 
 * an instance of program in execution
 
-*an asynchronous activity
+* an asynchronous activity
 
-*unit of work individually schedulable by an operation system
+* unit of work individually schedulable by an operation system
+
+and many other ways. A process is a program that executes or carries out. 
+
+### Process Management
+
+OS assists hardware performing functions. It keeps track of all current processes and assigns system resources to them based on policies targeted towards meeting performance objectives.

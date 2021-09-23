@@ -24,7 +24,5 @@ Contiguous Organization: Organizing programs into sequential modules that cannot
 Non-contiguous Organization: Computer memory organized into multiple locations separated by need vs. available space.
 
 ### Segmentation
-A common way to attain memory protection. A value that identifies a segment and offset are included a instruction operand.  
+A common way to attain memory protection. A value that identifies a segment and offset are included a instruction operand. \*hard to rewrite\*
 
-
-hhhh

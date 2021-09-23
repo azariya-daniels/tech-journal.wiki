@@ -6,4 +6,6 @@
 
 **Virtual Memory**: makes an application believe that it has working memory while they actually do not and there is a possibility of overflow on to disk storage. The operating system and the CPU co-manage virtual memory responsibility
 
-**Paging**: 
+**Paging**: Physical memory is split into page frames and the program is split into pages. 
+
+

@@ -21,4 +21,4 @@ Contiguous Organization: Organizing programs into sequential modules that cannot
 Non-contiguous Organization: Computer memory organized into multiple locations separated by need vs. available space.
 
 ### Segmentation
-> 
+> a common way to attain memory protection. 

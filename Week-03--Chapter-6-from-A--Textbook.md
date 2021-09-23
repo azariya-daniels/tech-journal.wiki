@@ -9,3 +9,9 @@
 **Paging**: Physical memory is split into page frames and the program is split into pages. 
 
 
+### Memory management requirements
+Relocation: programs that are not in a fixed point in memory but are in different areas
+
+Protection: all process should be protected against issues created by other processes, intentionally and accidentally. All memory needs to be checked to make sure they only reference memory for that specific process
+
+Sharing: 

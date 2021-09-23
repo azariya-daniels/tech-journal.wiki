@@ -1,5 +1,8 @@
 ## Memory Management Handout Summary
 ### Basic Memory Management
+\*kind of hard to take notes on the two papers because a lot of the information is already simplified\*
+
+
 **Partitioning**: Partitioning is splitting memory into multiple sections it allows the system to multiprogram and multitask. There can be either variable or fixed partitions
 > * Fixed Partitioning: the physical memory is divided into partitions and then a process will be assigned to them
 > * Variable Partitioning: handles the problem of internal fragmentation found in fixed partitioning by allowing the size of the partitions to be changed after they are created
@@ -21,4 +24,4 @@ Contiguous Organization: Organizing programs into sequential modules that cannot
 Non-contiguous Organization: Computer memory organized into multiple locations separated by need vs. available space.
 
 ### Segmentation
-> a common way to attain memory protection. 
+A common way to attain memory protection. A value that identifies a segment and offset are included a instruction operand.

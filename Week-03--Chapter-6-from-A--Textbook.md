@@ -1,4 +1,4 @@
-## Memory Management Handout Summary
+## Memory Management Summary
 ### Basic Memory Management
 \*kind of hard to take notes on the two papers because a lot of the information is already simplified\*
 
@@ -26,3 +26,5 @@ Non-contiguous Organization: Computer memory organized into multiple locations s
 ### Segmentation
 A common way to attain memory protection. A value that identifies a segment and offset are included a instruction operand. \*hard to rewrite\*
 
+
+## Process Management Summary

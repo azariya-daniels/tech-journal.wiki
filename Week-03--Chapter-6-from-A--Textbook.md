@@ -40,4 +40,6 @@ and many other ways. A process is a program that executes or carries out.
 
 ### Process Management
 
-OS assists hardware performing functions. It keeps track of all current processes and assigns system resources to them based on policies targeted towards meeting performance objectives.
+OS assists hardware performing functions. It keeps track of all current processes and assigns system resources to them based on policies targeted towards meeting performance objectives. A single processor can be shared with multiple processes a with scheduled algorithm to help determine when to stop working on one processes and when to move to another.
+
+Process management functions for the OS include; Process creation, termination of the process, controlling the progress of the process, process scheduling, dispatching, interrupt/exceptional handling 

@@ -53,3 +53,6 @@ Process management functions for the OS include; Process creation, termination o
 * **Suspended**: the process is able to run but the OS has put it on the sidelines
 
 * **Ready**: the process is in the memory and will carry out given CPU time
+
+
+### Implementation of Process

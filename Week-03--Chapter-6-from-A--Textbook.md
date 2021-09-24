@@ -42,4 +42,14 @@ and many other ways. A process is a program that executes or carries out.
 
 OS assists hardware performing functions. It keeps track of all current processes and assigns system resources to them based on policies targeted towards meeting performance objectives. A single processor can be shared with multiple processes a with scheduled algorithm to help determine when to stop working on one processes and when to move to another.
 
-Process management functions for the OS include; Process creation, termination of the process, controlling the progress of the process, process scheduling, dispatching, interrupt/exceptional handling 
+Process management functions for the OS include; Process creation, termination of the process, controlling the progress of the process, process scheduling, dispatching, interrupt/exceptional handling and many more. Processes go through one of 5 states
+
+* **Executing**: the process is currently running and has control of the CPU
+
+* **Waiting**: the process is not able to run and has to wait until the CPU is available
+
+* **Blocked**: the process is waiting on I/O to arrive or to be sent
+
+* **Suspended**: the process is able to run but the OS has put it on the sidelines
+
+* **Ready**: the process is in the memory and will carry out given CPU time

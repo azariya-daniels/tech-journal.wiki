@@ -15,4 +15,14 @@ This method uses a segment table to move multiple areas of contiguous blocks. Th
 
 ## Indexed Allocation
      "Indexed allocation uses an index to directly track the file block locations." 
-After the users decides on a maximum file size, the file system assigns a header with a lineup of pointer large enough to cover all file blocks.
+After the users decides on a maximum file size, the file system assigns a header with a lineup of pointer large enough to cover all file blocks. A file blocks could be scattered around the disk so a file system needs to have extra mechanisms to make sure that the disk blocks are put together for better performance.
+
+## Multilevel Indexed Allocation
+With multilevel indexed allocation certain entries point to index blocks instead of data blocks. 
+> The file header hold 15 index pointers;
+> The first 12 go to data blocks,
+> the 13th pointer points to a single indirect block that contains 1,024 additional pointers to data
+> blocks
+> the 14th pointer in the file header points to a double indirect block that has 1,024 pointer to single 
+> indirect blocks. The 15th pointer points to a tripe indirect block, that contains 1,024 pointers to 
+> double indirect blocks

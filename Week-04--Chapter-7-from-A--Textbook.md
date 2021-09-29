@@ -15,3 +15,4 @@ This method uses a segment table to move multiple areas of contiguous blocks. Th
 
 ## Indexed Allocation
      "Indexed allocation uses an index to directly track the file block locations." 
+After the users decides on a maximum file size, the file system assigns a header with a lineup of pointer large enough to cover all file blocks.

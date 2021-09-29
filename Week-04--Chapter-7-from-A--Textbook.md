@@ -26,4 +26,5 @@ With multilevel indexed allocation certain entries point to index blocks instead
 > the 14th pointer in the file header points to a double indirect block that has 1,024 pointer to single 
 > indirect blocks. The 15th pointer points to a tripe indirect block, that contains 1,024 pointers to 
 > double indirect blocks
+
 Optimized for small and large files.

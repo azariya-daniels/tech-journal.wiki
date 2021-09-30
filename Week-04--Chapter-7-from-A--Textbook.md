@@ -27,4 +27,4 @@ With multilevel indexed allocation certain entries point to index blocks instead
 > indirect blocks. The 15th pointer points to a tripe indirect block, that contains 1,024 pointers to 
 > double indirect blocks
 
-Optimized for small and large files.
+Optimized for small and large files. The smaller files can be accessed through the first 12 pointers but larger files grow with the placement of index blocks. 

@@ -29,4 +29,4 @@ With multilevel indexed allocation certain entries point to index blocks instead
 
 Optimized for small and large files. The smaller files can be accessed through the first 12 pointers but larger files grow with the placement of index blocks. 
 
-:grey_exclamation: using a data block under a triple indirect block requires three different disk accesses; one for the triple indirect block, one for the double indirect block and a final for the single indirect block.
+:grey_exclamation: using a data block under a triple indirect block requires three different disk accesses; one for the triple indirect block, one for the double indirect block and a final for the single indirect block. The number of pointers given by the data round off the largest file size.

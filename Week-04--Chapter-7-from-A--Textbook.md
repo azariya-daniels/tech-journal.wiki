@@ -33,3 +33,8 @@ Optimized for small and large files. The smaller files can be accessed through t
 
 
 **Inverted allocation** hashes the file block content to a disk block location to move it. As a result, different blocks with the same content (empty blocks) are able to share the same disk block as storage.
+
+
+***
+
+# Hard Drive Overview

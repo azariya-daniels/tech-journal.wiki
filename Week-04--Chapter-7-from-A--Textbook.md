@@ -48,4 +48,6 @@ An extremely common method for storing data. They have more space for data than 
 > **Magnetic Hard Drive Geometry**
 Original mechanical hard drives are magnetic ones. They have multiple metal surfaces that are called platters and each one holds data on the front and the back. The platters have red and write heads that are sued to write the data via electromagnetism. The read/write head is given a charge that creates a magnetic field and the platters magnetic particles become affected and allow 1's and 0's to be induced onto the drive. 
 
-magnetic hard drives usually have two motors one that turns the platter and one to move the read and write heads.
+magnetic hard drives usually have two motors one that turns the platter and one to move the read and write heads. The Hard drives spins at different rates which are called revolutions per minute. The faster the RPM the faster the transfer rate and the more expensive. A head crash will happen if a read/write head touches a platter and can lead to damage on the platter or the head which will corrupt the data. Since mechanical hard drives fail the MTBF (mean time before failures)  is important to understand as well as, backing up your data. Magnetic hard drives have cylinders on them called tracks they are numbered starting from the outside and going in. Each on is separated to sectors divided into smaller ones, usually each sectors holds 512 bytes.
+
+## SSD Overview

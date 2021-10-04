@@ -51,4 +51,10 @@ Original mechanical hard drives are magnetic ones. They have multiple metal surf
 magnetic hard drives usually have two motors one that turns the platter and one to move the read and write heads. The Hard drives spins at different rates which are called revolutions per minute. The faster the RPM the faster the transfer rate and the more expensive. A head crash will happen if a read/write head touches a platter and can lead to damage on the platter or the head which will corrupt the data. Since mechanical hard drives fail the MTBF (mean time before failures)  is important to understand as well as, backing up your data. Magnetic hard drives have cylinders on them called tracks they are numbered starting from the outside and going in. Each on is separated to sectors divided into smaller ones, usually each sectors holds 512 bytes.
 
 ## SSD Overview
-SSD's us DRAM or nonvolatile (data that can be retained) flash memory. SSD's are good because they do not feature moving parts which is a main reason of drive failure. Since SSD's use flash memory they are quiet and secure.
+SSD's us DRAM or nonvolatile (data that can be retained) flash memory. SSD's are good because they do not feature moving parts which is a main reason of drive failure. Since SSD's use flash memory they are quiet and secure. SSD's are usually used in these industries
+
+1. Medical
+2. IT
+3. Industrial
+4. Automotive
+

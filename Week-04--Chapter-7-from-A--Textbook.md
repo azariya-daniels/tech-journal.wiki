@@ -46,4 +46,6 @@ Storage devices are used to store data through multiple mediums, one main one be
 An extremely common method for storing data. They have more space for data than flash drives and can transport data faster than a tape drive since they are commonly updated in computers they tend to have a wide variety of technical issues that include understanding the subsystem and OS and knowing how to configure and trouble shoot one. They can come in multiple sizes depending on your machine. 
 
 > **Magnetic Hard Drive Geometry**
-Original mechanical hard drives are magnetic ones. They have multiple metal surfaces that are called platters and each one holds data on the front and the back. The platters have red and write heads that are sued to write the data via electromagnetism. The read/write head is given a charge that creates a magnetic field and the platters magnetic particles become affected and allow 1's and 0's to be induced onto the drive.
+Original mechanical hard drives are magnetic ones. They have multiple metal surfaces that are called platters and each one holds data on the front and the back. The platters have red and write heads that are sued to write the data via electromagnetism. The read/write head is given a charge that creates a magnetic field and the platters magnetic particles become affected and allow 1's and 0's to be induced onto the drive. 
+
+magnetic hard drives usually have two motors one that turns the platter and one to move the read and write heads.

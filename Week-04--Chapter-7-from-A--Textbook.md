@@ -37,8 +37,10 @@ Optimized for small and large files. The smaller files can be accessed through t
 
 ***
 
-# Storage Devices Overview
+# Chapter 7 Overview
+
+## Storage Devices Overview
 Storage devices are used to store data through multiple mediums, one main one being magnetic drives which can be hard drives. Data is also commonly stored "in the cloud" which uses the internet. Another common method used to store data is cloud storage which is used by mobile devices, they back up the data on the devices and have redundant hard drives in their servers.
 
-# Hard Drive Overview
+## Hard Drive Overview
 An extremely common method for storing data. They have more space for data than flash drives and can transport data faster than a tape drive since they are commonly updated in computers they tend to have a wide variety of technical issues that include understanding the subsystem and OS and knowing how to configure and trouble shoot one. They can come in multiple sizes depending on your machine.

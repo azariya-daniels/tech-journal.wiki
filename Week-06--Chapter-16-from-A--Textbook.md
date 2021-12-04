@@ -75,4 +75,14 @@ When a windows computer does not boot correctly, advanced boot options allows th
 ## System Configuration Utility
 System Configuration utility is used to troubleshoot startup issues by disabling startup programs and services either one at a time or multiple at a time. Which slims the chance of making typing errors or any other mistakes. This ability can only be accessed by Administrators
 
+## Task Manager
+     Displays applications currently loaded into memory, processes that are currently running, processor usage, and memory details
+It is commonly used to kill programs that have quit responding, and can be used to get a graphical overview of how the system performs or which programs use significant memory.
+
 ### Guiding Questions
+**Pick one of these tools available in the System Management console (Task Scheduler, Event Viewer, Shared Folders). Do you think you would find it useful when doing your day-to-day computing tasks? Why or why not?**
+      Task Scheduler would be useful for day to day computing tasks because it allows users tp execute apps on a regular basis and it allows the user to do other advanced things on their system
+
+
+**What is the usefulness of a tool like Windows Task Manager? Have you ever used this tool in the past, and for what purposes?**
+       Task Manager is useful because it allows a user to see a possible reasons to why their system is moving slower than usual. I have used it in the past when my computer is moving slow to see if there is a certain program making my computer slow.

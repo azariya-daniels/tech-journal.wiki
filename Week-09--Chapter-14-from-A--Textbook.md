@@ -14,4 +14,17 @@ The physical network topology is how the network is wired.
 
        Figure 14.6 Chapter 14 - Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition
 
-** The OSI Model
+## The OSI Model
+The OSI Model (Open Systems Interconnect) model is a standard for information transfer across the network. 
+
+![](https://miro.medium.com/max/2400/1*17Zz6v0HWIzgiOzQYmO6lA.jpeg)
+
+[Z3R0 OSI Model](https://int0x33.medium.com/day-51-understanding-the-osi-model-f22d5f3df756)
+
+1. Physical: Defines how bits are transferred and received
+2. Data Link: Encapsulates bits into frames
+3. Network: Provides path selection between two networks.
+4. Transport: Provides the mechanisms for how data is sent, such as reliability and error correction
+5. Session: Manages the communication and synchronization between network devices.
+6. Presentation: Translates data from one character set to another
+7. Application: Provides network services to any software application running on the network.

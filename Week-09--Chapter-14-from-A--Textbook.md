@@ -43,3 +43,29 @@ A Network Protocol is a data communication language. TCP/IP is the protocol suit
 
 
 ## Network Addressing
+Network Adapters normally have two types of addresses assigned:
+1. MAC Address: 42-bit number that is unique and burned into a chip located on a NIC and is represented in hexadecimal.
+2. IP Address: two types IPv4 and IPv6. IPv4 is the most common IP Addressing used on LANs.
+
+## IP Addressing
+An IP Address is broken into 2 parts: a network number and a host address.
+
+Network Number: the portion of an IP address that represents which network the computer is on.
+Host Address: Represents the specific computer on the network.
+
+*Subnet Mask: A number that a computer uses to determine which part of the IP address represents the network and which portion represents the hosts.
+
+### Network Troubleshooting
+
+Make sure to identify the device/system not working to fix the issue. There are various different ways to identify the problem and fix it as quick as possible.
+
+## Guiding Questions
+
+**How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)? Justify your answer.**
+Champlains network is a LAN because all computers are generally close to each other.
+
+**Between the OSI and TCP/IP Model, which one seems more useful for describing networks? Justify your answer.**
+The OSI Model is more useful for describing networks because it goes more in depth that the TCP/IP model does and as more steps broken down into smaller parts
+
+**Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?**
+First I would make sure that the computer is connected to the internet, ask the user to restart the computer and if that does not work then i will ping the ip for the computer

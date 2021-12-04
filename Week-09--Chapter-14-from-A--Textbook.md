@@ -28,3 +28,18 @@ The OSI Model (Open Systems Interconnect) model is a standard for information tr
 5. Session: Manages the communication and synchronization between network devices.
 6. Presentation: Translates data from one character set to another
 7. Application: Provides network services to any software application running on the network.
+
+## The TCP/IP Model
+A Network Protocol is a data communication language. TCP/IP is the protocol suite used in networks today, it is the most common network protocol  and is required when accessing the internet. The TCP/IP Model describes how information flows through the computer when TCP/IP -based protocols are used.
+
+![](https://learning.oreilly.com/api/v2/epubs/urn:orm:book:9780134393193/files/graphics/14fig37.jpg)
+
+     Figure 14.37 TCP/IP message formatting - Complete CompTIA A+ Guide to IT Hardware and Software, Seventh Edition
+
+* Application: TCP/IP Baes application layer protocols format data specific for the purpose; equivalent to the application presentation and session layers of the OSI Model.
+* Transport: Transport layer protocols add port numbers in the header, sot the computer can identify which application sends the data
+* Internet: Sometimes called the internetwork layer, IP is the most common Internet layer protocol
+* Network Access: Called link layer in the original RFC, defines how to format the data for the type of network used.
+
+
+## Network Addressing

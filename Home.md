@@ -1,7 +1,10 @@
 # Zari's tech journal
-## Course Journal
+## SYS-140
 * [[SYS-140]]
 * [[SYS-140 Tech Journals]]
+
+## NET-150
+*[[NET-150 Tech Journals]]
 
 ***
 # Topics

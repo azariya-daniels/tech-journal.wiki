@@ -164,6 +164,8 @@ Ginter troubleshooting tips: Ipconfig, ping, nslookup (8.8.8.8)
 Problem: your kitchen light is not working
 **Gather info**
 > Other lights?
+
+
 **Analyze**
 **Eliminate**
 **Hypothesis**
